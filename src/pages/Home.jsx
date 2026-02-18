@@ -30,7 +30,7 @@ export default function Home() {
             <span className="text-gradient">{homeData.name}</span>
           </h1>
           
-          <p className="text-gray-400 text-base md:text-lg mb-8 max-w-lg leading-relaxed line-clamp-4 md:line-clamp-none">
+          <p className="text-gray-400 text-base md:text-lg mb-8 max-w-lg leading-relaxed">
              {homeData.intro}
           </p>
 
@@ -41,6 +41,14 @@ export default function Home() {
               </span>
               <span className="btn-primary-content">
                 View Projects <ArrowRight size={18} />
+              </span>
+            </ScrollLink>
+            <ScrollLink to="about" smooth={true} offset={-80} className="btn-primary group cursor-pointer">
+              <span className="absolute inset-0 rounded-lg overflow-hidden">
+                <span className="btn-bg absolute w-0 h-0 transition-all duration-500 ease-out bg-purple-500 rounded-full group-hover:w-56 group-hover:h-56"></span>
+              </span>
+              <span className="btn-primary-content">
+                About Me
               </span>
             </ScrollLink>
           </div>
