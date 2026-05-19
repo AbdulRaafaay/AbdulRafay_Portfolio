@@ -1,15 +1,15 @@
 const about = {
 	fullName: "Abdul Rafay",
 
-	bio: `I'm a Cybersecurity student at FAST NUCES Islamabad, and what genuinely excites me is a question I keep coming back to: what happens when you bring AI into the heart of network security?
+	bio: `I'm a Cybersecurity student at FAST NUCES Islamabad, currently working as a Junior Full Stack Developer at Markhor Systems — where I ship production-grade SaaS platforms, AI-powered applications, and mobile systems with real users and real stakes.
 
-Not as a buzzword — but as a real answer to real problems. Networks generate more data than any analyst can process. Threats evolve faster than static rules can keep up. I'm fascinated by the idea that machine learning could change that — detecting anomalies that humans would miss, adapting to new attack patterns, and making security systems that actually get smarter over time.
+What genuinely pulls me forward is the intersection of AI and security. Not as a trend to follow, but as a space where genuinely hard problems live — securing systems that learn, detecting threats with models that adapt, and building AI that doesn't become the vulnerability. Projects like VeriChain AI, Vigilance, and QuantumShield are early steps along that path.
 
-That's the direction I want to grow in. I'm still early in that journey, and I think being honest about that matters. What I bring right now is curiosity, a habit of building things to understand them, and a genuine drive to keep learning — whether that's through hands-on labs, research papers, or projects that push me past what I already know.`,
+I think the most interesting work happens where these two fields overlap: where security thinking shapes how AI systems are built, and where AI reshapes what's possible in defense. I'm still building toward that — but I show up with curiosity, a bias toward building things rather than just studying them, and a commitment to understanding problems deeply before claiming to have solved them.`,
 
-	devBio: `Backend-focused Full-Stack Developer with hands-on experience building enterprise-grade applications using Node.js, Express, PostgreSQL, and MongoDB. Proven expertise in designing scalable REST APIs, implementing secure JWT authentication with role-based access control, and developing complex data processing pipelines. Experience integrating third-party services (Stripe, OpenAI) and building production-ready systems with comprehensive error handling, validation, and logging.`,
+	devBio: `Full-Stack Developer shipping production software at Markhor Systems, with hands-on experience across the full delivery lifecycle — backend architecture, REST API design, third-party service integration, and frontend development. Proficient in React, Next.js, React Native, Node.js, Fastify, PostgreSQL, MongoDB, and TypeScript. Deep experience integrating AI services (OpenAI, Anthropic Claude), building subscription systems with Stripe, and engineering secure authentication flows including JWT rotation, OAuth, and magic-link auth.`,
 
-	cyberBio: `Cybersecurity specialist with a strong focus on network security and AI-powered automation. Skilled in building automated SOC pipelines using Wazuh, TheHive, and Cortex, and applying machine-learning techniques to detect anomalies in SQL and network traffic. Experienced with intrusion-detection tools such as Snort and pfSense, and familiar with secure SaaS environments including RBAC models, JWT-based authentication flows, and TLS-based secure communication.`,
+	cyberBio: `Cybersecurity specialist focused on the convergence of AI and security engineering. Built a zero-trust enterprise auth platform (VeriChain AI) combining ZKP, mTLS, and Isolation Forest anomaly detection; engineered a post-quantum secure messaging system using ML-KEM-768 and ML-DSA-65; and developed an AI-assisted forensics engine (Vigilance) with RAG-powered artifact analysis. Also experienced in SOC automation (Wazuh, TheHive, Cortex, MISP), penetration testing, and network security.`,
 
 	education: [
 		{

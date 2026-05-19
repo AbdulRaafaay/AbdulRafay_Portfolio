@@ -1,15 +1,15 @@
 const home = {
   name: "Abdul Rafay",
-  title: "Cybersecurity Student & Full-Stack Developer",
+  title: "Full-Stack Developer & Cybersecurity Engineer",
   roles: [
-    "Backend Developer",
-    "SOC Automation Engineer",
     "Full-Stack Developer",
+    "AI Security Engineer",
+    "Backend Engineer",
+    "SOC Automation Engineer",
+    "Mobile Developer",
     "Penetration Tester",
-    "Security Researcher",
-    "Network Defender",
   ],
-  intro: `Cybersecurity student at FAST NUCES building at the intersection of security and software. I engineer automated SOC pipelines, conduct penetration tests, and build production-grade SaaS backends — bringing a security-first mindset to every line of code I write.`,
+  intro: `Full-stack developer shipping production SaaS and AI-powered systems at Markhor Systems, with deep roots in cybersecurity — from zero-trust architectures and post-quantum cryptography to SOC automation and digital forensics. I build at the intersection of AI and security.`,
   socials: {
     github: "https://github.com/AbdulRaafaay",
     linkedin: "https://www.linkedin.com/in/abdul-rafay-25a102230/",

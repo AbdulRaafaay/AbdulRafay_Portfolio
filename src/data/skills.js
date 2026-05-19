@@ -1,11 +1,11 @@
 const skills = {
   // Developer Track
   devStack: {
-    languages: ["JavaScript", "Python", "C++", "SQL"],
-    frontend: ["React.js", "Next.js", "Tailwind CSS", "HTML", "CSS"],
-    backend: ["Node.js", "Express.js", "REST APIs", "JWT Auth", "Stripe", "OpenAI API"],
-    databases: ["PostgreSQL", "MongoDB", "MySQL"],
-    devTools: ["Git", "GitHub", "Docker", "Postman", "VS Code"],
+    languages: ["JavaScript", "TypeScript", "Python", "C++", "SQL"],
+    frontend: ["React.js", "React Native", "Next.js", "Tailwind CSS", "D3.js", "HTML", "CSS"],
+    backend: ["Node.js", "Express.js", "Fastify", "REST APIs", "JWT Auth", "Stripe", "OpenAI API", "BullMQ"],
+    databases: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "SQLite"],
+    devTools: ["Git", "GitHub", "Docker", "Postman", "AWS S3", "Cloudflare R2", "VS Code"],
   },
 
   // Security Track
@@ -13,9 +13,10 @@ const skills = {
     soarSiem: ["Wazuh", "TheHive", "Cortex", "MISP"],
     pentestTools: ["Metasploit", "Burp Suite", "Nmap", "SQLmap", "Nikto", "Hydra", "ffuf"],
     idsFirewall: ["Snort", "pfSense", "Suricata"],
-    forensics: ["FTK Imager", "Wireshark", "Autopsy"],
+    forensics: ["FTK Imager", "Wireshark", "Autopsy", "FAISS", "RAG"],
+    cryptography: ["ZKP", "mTLS", "ML-KEM-768", "ML-DSA-65", "HMAC", "Solidity"],
     os: ["Kali Linux", "Ubuntu", "Windows"],
-    cloud: ["Docker"],
+    cloud: ["Docker", "Traefik"],
   },
 
   // Shared

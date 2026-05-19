@@ -1,18 +1,103 @@
 const projects = [
-  // Jan 2026 – Present
+  // April 2026 – Present
+  {
+    title: "Veloxa – Privacy-First WiFi Intelligence App",
+    category: "dev",
+    featured: true,
+    description: "Privacy-first network intelligence mobile app running six parallel device discovery methods entirely on-device, with a full subscription backend.",
+    tech: "React Native, Expo, Fastify, PostgreSQL, Swift, Kotlin",
+    date: "April 2026 – Present",
+    github: null,
+    bullets: [
+      "Built a privacy-first network intelligence mobile app running six parallel device discovery methods — ARP sweep, mDNS, SSDP, NetBIOS, TCP sweep, and router DHCP scraping — enriching each discovered device with OUI vendor lookup, reverse DNS, and type classification entirely on-device.",
+      "Wrote custom native modules in Swift and Kotlin for TCP ping, raw ICMP sweeps, kernel ARP table reading, and WiFi/cellular info — enabling low-level network primitives unavailable through standard cross-platform APIs.",
+      "Delivered a statistically rigorous speed test engine modelled after Cloudflare's methodology with multi-stream parallel testing, percentile-based reporting, live Mbps graphing, and per-run SQLite history with CSV/JSON export.",
+      "Implemented a full subscription backend with passwordless magic-link authentication, JWT refresh token rotation, server-side Apple StoreKit 2 and Google Play Billing receipt verification, and Traefik-managed infrastructure with automatic TLS.",
+    ],
+  },
+
+  // April 2026 – Present
+  {
+    title: "Caviendoo – Agricultural Intelligence Platform",
+    category: "dev",
+    featured: true,
+    description: "Interactive geospatial platform for Tunisian fruit production data with custom D3.js map rendering, trilingual support, and PostGIS spatial queries.",
+    tech: "Next.js, React, TypeScript, D3.js, PostgreSQL, Express, BullMQ, AWS S3",
+    date: "April 2026 – Present",
+    github: null,
+    bullets: [
+      "Built an interactive geospatial platform for Tunisian fruit production data, implementing custom D3.js map rendering with three dynamically switchable overlays for harvest density, aquifer water stress, and UV index — each driven by real agricultural data.",
+      "Engineered full trilingual support across English, French, and Arabic including complete RTL layout with logical CSS properties, and a debounced search service prioritizing exact matches across localized names, localities, and regions.",
+      "Architected the frontend around a strict data service abstraction layer, fully decoupling all React components from the data source so the transition from static mock data to a live API requires zero component changes.",
+      "Contributed to the full-stack backend including PostgreSQL with PostGIS for spatial queries, BullMQ background jobs for nightly environmental data fetching, and an automated image pipeline processing and uploading to AWS S3 via CloudFront.",
+    ],
+  },
+
+  // Mar 2026 – May 2026
+  {
+    title: "VeriChain AI – Zero-Trust Authentication Platform",
+    category: "security",
+    featured: true,
+    description: "Enterprise zero-trust security architecture combining ZKP authentication, mTLS, AI anomaly detection (94.8% recall), and blockchain-backed audit integrity.",
+    tech: "ZKP, mTLS, Isolation Forest, Solidity, Docker, Redis",
+    date: "Mar 2026 – May 2026",
+    github: "https://github.com/AbdulRaafaay/verichain-ai",
+    bullets: [
+      "Engineered a zero-trust security architecture combining Zero-Knowledge Proof authentication, mutual TLS (mTLS), AI-based anomaly detection, and blockchain-backed audit integrity for enterprise access control.",
+      "Implemented secure authentication and authorization workflows including replay-resistant nonce validation, Redis-backed session revocation, HMAC-protected service communication, and fail-closed policy enforcement.",
+      "Built an AI-driven behavioral risk engine using Isolation Forest with hybrid z-score anomaly scoring, achieving 94.8% attack-detection recall with real-time adaptive access decisions.",
+      "Designed tamper-evident audit infrastructure using Merkle tree anchoring and Solidity smart contracts with multi-signature policy enforcement, immutable session logging, and real-time integrity monitoring.",
+    ],
+  },
+
+  // April 2026 – May 2026
+  {
+    title: "QuantumShield – Post-Quantum Secure Messaging",
+    category: "security",
+    featured: true,
+    description: "End-to-end encrypted messaging using ML-KEM-768 and ML-DSA-65 with a zero-server-trust model — cryptographically resilient against quantum adversaries.",
+    tech: "Node.js, React, MongoDB, ML-KEM-768, ML-DSA-65",
+    date: "April 2026 – May 2026",
+    github: "https://github.com/AbdulRaafaay/Post-Quantum-Secure-Messaging-System",
+    bullets: [
+      "Implemented end-to-end encrypted messaging using ML-KEM-768 for key encapsulation and ML-DSA-65 for digital signatures — providing cryptographic resilience against both classical and quantum-enabled adversaries.",
+      "Designed a zero-server-trust model where private keys are generated and stored exclusively in the browser, the server holds only public keys and ciphertext, and all sensitive cryptographic operations remain fully client-side.",
+      "Applied transcript-bound signatures on both handshake and message payloads, with unique IV constraints on stored ciphertexts as a replay-defense mechanism and SHA-256 safety number fingerprints for out-of-band identity verification.",
+      "Secured the backend with rate limiting, Helmet security headers, CORS restrictions, and ownership-enforced authorization middleware ensuring participants can only access their own conversation data.",
+    ],
+  },
+
+  // April 2026
+  {
+    title: "Vigilance – AI-Assisted Digital Forensics Engine",
+    category: "security",
+    featured: true,
+    description: "Forensic analysis engine ingesting disk images, extracting Windows artifacts, scoring anomalies via Isolation Forest, and enabling natural-language RAG queries against evidence.",
+    tech: "Python, FAISS, Gradio, RAG, Isolation Forest",
+    date: "April 2026",
+    github: "https://github.com/AbdulRaafaay/Vigilance",
+    bullets: [
+      "Built a forensic analysis engine that ingests raw and EWF disk images, automatically extracts Windows artifacts including event logs, registry hives, USB history, browser data, and Recycle Bin entries, then scores suspicious events using Isolation Forest anomaly detection.",
+      "Implemented a Retrieval-Augmented Generation pipeline enabling investigators to ask natural language questions directly against extracted forensic artifacts, with evidence-grounded responses and a multi-LLM fallback chain for uninterrupted availability.",
+      "Designed a SHA-256 hash-locked case caching architecture keying all extracted artifacts per image, preventing AI reasoning from operating on mismatched evidence sources.",
+      "Delivered investigator-facing features including an anomaly-tagged artifact dashboard, PDF forensic report generation with chain-of-custody metadata, and comprehensive USB, browser, and communication artifact extraction.",
+    ],
+  },
+
+  // Jan 2026 – April 2026
   {
     title: "Memora – AI-Powered Educational Platform",
     category: "dev",
     featured: true,
     description: "Production-grade SaaS backend transforming audio/PDF uploads into structured educational content via OpenAI.",
     tech: "MongoDB, Node.js, Express, React.js, TypeScript, OpenAI, Stripe",
-    date: "Jan 2026 – Present",
+    date: "Jan 2026 – April 2026",
     github: null,
     bullets: [
-      "Architected a production-grade SaaS backend using Express.js with TypeScript, implementing modular MVC architecture with service layers to separate business logic from HTTP handling.",
-      "Built a complex AI-driven content pipeline integrating OpenAI API to transform user uploads (audio, PDFs) into structured educational content, with robust prompt engineering and JSON parsing.",
-      "Designed and implemented secure Stripe webhook integration using express.raw middleware with signature verification for tamper-proof subscription management.",
-      "Implemented comprehensive security architecture including JWT authentication, bcrypt password hashing, Helmet security headers, express-rate-limit for DDoS protection, and CORS configuration.",
+      "Architected a production-grade SaaS backend using Express.js with TypeScript, implementing modular MVC architecture with service layers to separate business logic from HTTP handling for scalability and maintainability.",
+      "Built a complex AI-driven content pipeline integrating OpenAI API to transform user uploads (audio, PDFs) into structured educational content, implementing robust prompt engineering and JSON parsing with validation.",
+      "Designed and implemented secure Stripe webhook integration using express.raw middleware with signature verification for tamper-proof subscription management, handling payment events and updating user access in real-time.",
+      "Implemented comprehensive security architecture including JWT authentication, bcrypt password hashing, Helmet security headers, express-rate-limit for DDoS protection, and CORS configuration for cross-origin security.",
     ],
   },
 
@@ -20,7 +105,7 @@ const projects = [
   {
     title: "Aurixon – Enterprise ESG & Carbon Management Platform",
     category: "dev",
-    featured: true,
+    featured: false,
     description: "Multi-tenant SaaS platform for carbon emissions tracking, CSRD compliance reporting, and GHG Protocol calculations.",
     tech: "PostgreSQL, React.js, Node.js, Express, Stripe, pdfkit",
     date: "Jan 2026 – Feb 2026",
@@ -37,7 +122,7 @@ const projects = [
   {
     title: "CyberAware – Cybersecurity Incident Management System",
     category: "dev",
-    featured: true,
+    featured: false,
     description: "Production-ready MERN application for incident tracking with RBAC, JWT auth, Redis caching, and Docker deployment.",
     tech: "MongoDB, React.js, Node.js, Express, Redis, Docker, Swagger",
     date: "Nov 2025 – Dec 2025",
@@ -71,7 +156,7 @@ const projects = [
   {
     title: "Machine Learning for Database Intrusion Detection",
     category: "security",
-    featured: true,
+    featured: false,
     description: "ML intrusion detection pipeline achieving 91.90% recall using SQL fingerprinting and TSASM clustering.",
     tech: "Python, Scikit-learn, NumPy, Pandas, MySQL",
     date: "Oct 2025 – Nov 2025",
