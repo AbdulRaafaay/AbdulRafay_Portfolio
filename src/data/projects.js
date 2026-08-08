@@ -21,15 +21,34 @@ const projects = [
     title: "Caviendoo – Agricultural Intelligence Platform",
     category: "dev",
     featured: true,
-    description: "Interactive geospatial platform for Tunisian fruit production data with custom D3.js map rendering, trilingual support, and PostGIS spatial queries.",
-    tech: "Next.js, React, TypeScript, D3.js, PostgreSQL, Express, BullMQ, AWS S3",
+    description: "Production geospatial atlas mapping 7,075 fruit cultivars across 17 countries with D3 choropleths, PostGIS, AI-verified media pipelines, 10-language i18n, and self-hosted infrastructure.",
+    tech: "Next.js, TypeScript, D3.js, PostgreSQL/PostGIS, Prisma, BullMQ, Redis, Docker, AWS S3",
     date: "April 2026 – Present",
     github: null,
+    live: "https://www.caviendoo.com/",
     bullets: [
-      "Built an interactive geospatial platform for Tunisian fruit production data, implementing custom D3.js map rendering with three dynamically switchable overlays for harvest density, aquifer water stress, and UV index — each driven by real agricultural data.",
-      "Engineered full trilingual support across English, French, and Arabic including complete RTL layout with logical CSS properties, and a debounced search service prioritizing exact matches across localized names, localities, and regions.",
-      "Architected the frontend around a strict data service abstraction layer, fully decoupling all React components from the data source so the transition from static mock data to a live API requires zero component changes.",
-      "Contributed to the full-stack backend including PostgreSQL with PostGIS for spatial queries, BullMQ background jobs for nightly environmental data fetching, and an automated image pipeline processing and uploading to AWS S3 via CloudFront.",
+      "Built and operated a production multi-country agricultural intelligence atlas covering 7,075 named fruit cultivars across 17 countries and 602 administrative regions.",
+      "Implemented interactive D3.js choropleth maps with switchable overlays for harvest density, aquifer water stress, and UV index, backed by PostgreSQL, PostGIS, Prisma, and country-scoped data models.",
+      "Engineered AI-assisted media and data pipelines using Claude vision, OpenAI image generation, NASA POWER, SoilGrids, OpenUV, USDA, GBIF, and FAOSTAT integrations with BullMQ background workers.",
+      "Provisioned and administered the self-hosted production stack on AWS EC2 with Docker, Coolify, Traefik, PostgreSQL, Redis, S3-compatible object storage, CDN delivery, and separate frontend/API/admin deployables.",
+    ],
+  },
+
+  // April 2026 – Present
+  {
+    title: "Enhancia – AI Real Estate Media Platform",
+    category: "dev",
+    featured: true,
+    description: "Production AI platform for real-estate teams to enhance photos, virtually stage rooms, generate floor plans, create AI videos, write listing copy, and manage credit-based billing.",
+    tech: "Next.js, TypeScript, MongoDB, BullMQ, Redis, Supabase Storage, Stripe, Gemini, OpenAI, Kling, Remotion",
+    date: "April 2026 – Present",
+    github: null,
+    live: "https://enhancia.ai/",
+    bullets: [
+      "Built a credit-metered real-estate media workspace where users upload property photos, run AI enhancement/staging/video/floor-plan tools, and manage generated assets per project.",
+      "Designed async generation flows that reserve credits atomically, upload sources to Supabase Storage, enqueue BullMQ jobs, process work in dedicated workers, refund failures, and expose polling-based job status to the UI.",
+      "Integrated Gemini and OpenAI image editing, OpenAI copy generation, Kling image-to-video, Shotstack rendering, Remotion previews, ffmpeg processing, Mapbox geocoding, Stripe subscriptions, and GoHighLevel automation.",
+      "Implemented production-grade controls across authentication, single active sessions, admin-configurable prompts/pricing, rate limiting, ownership-scoped queries, Stripe webhook replay protection, and worker-based deployment on Coolify.",
     ],
   },
 
@@ -93,6 +112,7 @@ const projects = [
     tech: "MongoDB, Node.js, Express, React.js, TypeScript, OpenAI, Stripe",
     date: "Jan 2026 – April 2026",
     github: null,
+    live: "https://memora-study.com/",
     bullets: [
       "Architected a production-grade SaaS backend using Express.js with TypeScript, implementing modular MVC architecture with service layers to separate business logic from HTTP handling for scalability and maintainability.",
       "Built a complex AI-driven content pipeline integrating OpenAI API to transform user uploads (audio, PDFs) into structured educational content, implementing robust prompt engineering and JSON parsing with validation.",
