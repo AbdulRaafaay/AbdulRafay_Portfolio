@@ -41,7 +41,7 @@ const projects = [
     featured: true,
     description: "Production AI platform for real-estate teams to enhance photos, virtually stage rooms, generate floor plans, create AI videos, write listing copy, and manage credit-based billing.",
     tech: "Next.js, TypeScript, MongoDB, BullMQ, Redis, Supabase Storage, Stripe, Gemini, OpenAI, Kling, Remotion",
-    date: "April 2026 – Present",
+    date: "June 2026 – Present",
     github: null,
     live: "https://enhancia.ai/",
     bullets: [
