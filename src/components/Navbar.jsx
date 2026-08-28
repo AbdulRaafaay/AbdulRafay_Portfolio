@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link as ScrollLink } from 'react-scroll';
 import { Menu, X, Github, Linkedin, Code2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import homeData from '../data/home';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -66,10 +67,10 @@ export default function Navbar() {
           ))}
           
           <div className="flex items-center gap-4 pl-6 border-l border-gray-700">
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-white transition-colors">
+            <a href={homeData.socials.github} target="_blank" rel="noreferrer" className="text-gray-400 hover:text-white transition-colors">
               <Github size={20} />
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-white transition-colors">
+            <a href={homeData.socials.linkedin} target="_blank" rel="noreferrer" className="text-gray-400 hover:text-white transition-colors">
               <Linkedin size={20} />
             </a>
           </div>

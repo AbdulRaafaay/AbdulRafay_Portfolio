@@ -15,6 +15,7 @@ const SEC_SECTIONS = [
   { key: 'pentestTools', label: 'Pentest Tools' },
   { key: 'idsFirewall', label: 'IDS / Firewall' },
   { key: 'forensics', label: 'Forensics & AI' },
+  { key: 'identityGovernance', label: 'Identity & Governance' },
   { key: 'cryptography', label: 'Cryptography' },
   { key: 'os', label: 'Operating Systems' },
   { key: 'cloud', label: 'Cloud / Infra' },

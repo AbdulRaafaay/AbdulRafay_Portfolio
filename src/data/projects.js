@@ -8,8 +8,9 @@ const projects = [
     tech: "React Native, Expo, Fastify, PostgreSQL, Swift, Kotlin",
     date: "April 2026 – Present",
     github: null,
+    live: "https://veloxa.me",
     bullets: [
-      "Built a privacy-first network intelligence mobile app running six parallel device discovery methods — ARP sweep, mDNS, SSDP, NetBIOS, TCP sweep, and router DHCP scraping — enriching each discovered device with OUI vendor lookup, reverse DNS, and type classification entirely on-device.",
+      "Built at Markhor Systems as part of the mobile engineering team — a privacy-first network intelligence mobile app running six parallel device discovery methods — ARP sweep, mDNS, SSDP, NetBIOS, TCP sweep, and router DHCP scraping — enriching each discovered device with OUI vendor lookup, reverse DNS, and type classification entirely on-device.",
       "Wrote custom native modules in Swift and Kotlin for TCP ping, raw ICMP sweeps, kernel ARP table reading, and WiFi/cellular info — enabling low-level network primitives unavailable through standard cross-platform APIs.",
       "Delivered a statistically rigorous speed test engine modelled after Cloudflare's methodology with multi-stream parallel testing, percentile-based reporting, live Mbps graphing, and per-run SQLite history with CSV/JSON export.",
       "Implemented a full subscription backend with passwordless magic-link authentication, JWT refresh token rotation, server-side Apple StoreKit 2 and Google Play Billing receipt verification, and Traefik-managed infrastructure with automatic TLS.",
@@ -27,7 +28,7 @@ const projects = [
     github: null,
     live: "https://www.caviendoo.com/",
     bullets: [
-      "Built and operated a production multi-country agricultural intelligence atlas covering 7,075 named fruit cultivars across 17 countries and 602 administrative regions.",
+      "Built at Markhor Systems — a production multi-country agricultural intelligence atlas covering 7,075 named fruit cultivars across 17 countries and 602 administrative regions.",
       "Implemented interactive D3.js choropleth maps with switchable overlays for harvest density, aquifer water stress, and UV index, backed by PostgreSQL, PostGIS, Prisma, and country-scoped data models.",
       "Engineered AI-assisted media and data pipelines using Claude vision, OpenAI image generation, NASA POWER, SoilGrids, OpenUV, USDA, GBIF, and FAOSTAT integrations with BullMQ background workers.",
       "Provisioned and administered the self-hosted production stack on AWS EC2 with Docker, Coolify, Traefik, PostgreSQL, Redis, S3-compatible object storage, CDN delivery, and separate frontend/API/admin deployables.",
@@ -45,10 +46,27 @@ const projects = [
     github: null,
     live: "https://enhancia.ai/",
     bullets: [
-      "Built a credit-metered real-estate media workspace where users upload property photos, run AI enhancement/staging/video/floor-plan tools, and manage generated assets per project.",
+      "Built at Markhor Systems — a credit-metered real-estate media workspace where users upload property photos, run AI enhancement/staging/video/floor-plan tools, and manage generated assets per project.",
       "Designed async generation flows that reserve credits atomically, upload sources to Supabase Storage, enqueue BullMQ jobs, process work in dedicated workers, refund failures, and expose polling-based job status to the UI.",
       "Integrated Gemini and OpenAI image editing, OpenAI copy generation, Kling image-to-video, Shotstack rendering, Remotion previews, ffmpeg processing, Mapbox geocoding, Stripe subscriptions, and GoHighLevel automation.",
       "Implemented production-grade controls across authentication, single active sessions, admin-configurable prompts/pricing, rate limiting, ownership-scoped queries, Stripe webhook replay protection, and worker-based deployment on Coolify.",
+    ],
+  },
+
+  // Aug 2026 – Present (ongoing Final Year Project, expected through 2027)
+  {
+    title: "AEGIS: Governance-Aware Continuous Trust for Autonomous Maintenance Agents in Industrial IoT",
+    category: "security",
+    featured: true,
+    description: "Ongoing Final Year Project (2026–2027) specializing a five-layer zero-trust platform — built during an R&D internship at Protect Lab, FAST-NUCES — for governed autonomous predictive-maintenance agents in Industrial IoT: device-bound identity, policy-as-code, continuous risk scoring, and short-lived verifiable capabilities.",
+    tech: "OIDC/OAuth2, Keycloak, OPA/Rego, gRPC, Kubernetes (AKS), Windows CNG/TPM, Groth16, FastAPI, Redis, MQTT, OPC UA",
+    date: "Aug 2026 – Present (FYP)",
+    github: null,
+    bullets: [
+      "Ongoing Final Year Project, running through 2027, that specializes AEGIS — a five-layer continuous-trust architecture originally built during an Applied R&D internship at Protect Lab, FAST-NUCES — into a governed platform for autonomous predictive and diagnostic maintenance agents in Industrial IoT.",
+      "Extending the platform's device-bound identity, OPA/Rego policy-as-code, and behavioral risk engine with a governance-aware agent-creation and lifecycle model for plant diagnostic, OEM diagnostic, and maintenance-coordinator agents operating over a software-defined industrial testbed (MQTT telemetry, OPC UA control).",
+      "Designing a hybrid, calibrated Layer 3 risk model with uncertainty and out-of-distribution abstention, evaluated on public industrial datasets (NASA IMS, MIMII, HAI) plus AEGIS-generated cross-layer authorization traces, using temporal and agent-disjoint splits with ablation studies.",
+      "Issuing short-lived, narrowly-scoped verifiable capability tokens (with Groth16 zero-knowledge proof foundations) so a compromised or misbehaving maintenance agent's authority stays bounded even after successful authentication, deployed and evaluated on Azure Kubernetes Service.",
     ],
   },
 
@@ -114,7 +132,7 @@ const projects = [
     github: null,
     live: "https://memora-study.com/",
     bullets: [
-      "Architected a production-grade SaaS backend using Express.js with TypeScript, implementing modular MVC architecture with service layers to separate business logic from HTTP handling for scalability and maintainability.",
+      "Built at Markhor Systems — architected a production-grade SaaS backend using Express.js with TypeScript, implementing modular MVC architecture with service layers to separate business logic from HTTP handling for scalability and maintainability.",
       "Built a complex AI-driven content pipeline integrating OpenAI API to transform user uploads (audio, PDFs) into structured educational content, implementing robust prompt engineering and JSON parsing with validation.",
       "Designed and implemented secure Stripe webhook integration using express.raw middleware with signature verification for tamper-proof subscription management, handling payment events and updating user access in real-time.",
       "Implemented comprehensive security architecture including JWT authentication, bcrypt password hashing, Helmet security headers, express-rate-limit for DDoS protection, and CORS configuration for cross-origin security.",
@@ -131,7 +149,7 @@ const projects = [
     date: "Jan 2026 – Feb 2026",
     github: null,
     bullets: [
-      "Developed a multi-tenant SaaS backend with PostgreSQL and node-postgres, implementing isolated data architecture with role-based access control (RBAC) ensuring data security across multiple organizations.",
+      "Built at Markhor Systems — developed a multi-tenant SaaS backend with PostgreSQL and node-postgres, implementing isolated data architecture with role-based access control (RBAC) ensuring data security across multiple organizations.",
       "Built a sophisticated calculation engine for carbon emissions, implementing complex emission factor lookup, scope classification (1, 2, 3), and unit conversion logic processing activity data against GHG Protocol standards.",
       "Designed RESTful APIs with Express.js following industry best practices for CSRD compliance reporting, including automated report generation using pdfkit and exceljs with transactional data integrity.",
       "Integrated Stripe for subscription management and Nodemailer for transactional emails, implementing robust error handling and input validation across all API endpoints.",
