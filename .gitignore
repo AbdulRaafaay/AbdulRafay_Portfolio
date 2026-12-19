@@ -28,3 +28,10 @@ dist-ssr
 projects/
 
 resume/
+
+scratch/
+
+.playwright-mcp/
+
+International Application/
+jobs/

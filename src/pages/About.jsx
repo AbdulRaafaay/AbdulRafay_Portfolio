@@ -95,6 +95,13 @@ export default function About() {
                     <span>{edu.dates}</span>
                     <span>{edu.location}</span>
                   </div>
+                  {edu.details && (
+                    <ul className="mt-3 space-y-1 text-sm text-gray-300 list-disc list-inside">
+                      {edu.details.map((d, i) => (
+                        <li key={i}>{d}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               ))}
             </div>
@@ -107,6 +114,18 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
+            {aboutData.researchInterests && (
+              <div className="mb-8">
+                <h4 className="text-lg font-semibold text-white mb-3">Research Interests</h4>
+                <div className="flex flex-wrap gap-3">
+                  {aboutData.researchInterests.map((r, i) => (
+                    <span key={i} className="px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-sm">
+                      {r}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
             <div className="flex items-center gap-3 mb-6">
               <div className="p-2 bg-pink-500/10 rounded-lg">
                 <Heart size={22} className="text-pink-400" />

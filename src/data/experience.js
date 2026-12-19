@@ -17,10 +17,10 @@ const experience = [
     location: "Islamabad, Pakistan",
     dates: "June 2026 – Aug 2026",
     bullets: [
-      "Built AEGIS: Governance-Aware Continuous Trust for Autonomous Agents — translating a peer-reviewed Continuous Trust Orchestration Fabric (CTOF) research architecture into a deployable five-layer platform for governing autonomous agents after login, spanning identity, policy, risk, capability, and enforcement.",
+      "Built the first prototype of AEGIS: Governance-Aware Continuous Trust for Autonomous Agents, a five-layer zero-trust platform that re-checks every request an AI agent makes to an industrial pump simulator instead of trusting a one-time login, spanning identity, policy, risk, capability and enforcement.",
       "Built a Windows device-bound identity flow using OIDC Authorization Code + PKCE + MFA, with non-exportable P-256 keys created via the Windows CNG Platform Crypto Provider and a companion app talking to a privileged LocalService agent over protected named pipes.",
-      "Implemented OPA/Rego policy evaluation, trust-engine building blocks for behavioral and lifecycle risk, verifiable-capability issuance with Groth16 proof foundations, and a Policy Enforcement Point with replay protection and hash-linked audit.",
-      "Containerized the platform and deployed staging services to Azure Kubernetes Service, adding CI/CD, Windows MSI release, and infrastructure workflows; this platform is the foundation now being specialized into my ongoing Final Year Project (2026–2027).",
+      "Implemented mutual TLS between gRPC services, OPA/Rego policy evaluation, short-lived capability tokens, a Policy Enforcement Point with replay protection, and a Raft-replicated, hash-chained audit ledger.",
+      "Containerized the platform and deployed it on Kubernetes (k3s) in AWS, with CI/CD, a Windows MSI release and infrastructure workflows. This prototype became the starting point of my Final Year Project.",
     ],
   },
   {

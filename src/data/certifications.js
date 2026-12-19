@@ -1,5 +1,11 @@
 const certifications = [
   {
+    title: "Certified in Cybersecurity (CC)",
+    platform: "ISC2",
+    date: "November 2026",
+    description: `ISC2 Certified in Cybersecurity (CC), an entry-level certification from ISC2 covering security principles, business continuity, disaster recovery and incident response, access control concepts, network security, and security operations.`,
+  },
+  {
     title: "Google Cybersecurity Professional Certificate",
     platform: "Google (Coursera)",
     date: "August 2026",
