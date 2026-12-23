@@ -5,10 +5,10 @@ const experience = [
     location: "Islamabad, Pakistan",
     dates: "Jan 2026 – Present",
     bullets: [
-      "Contributed to production-grade SaaS platforms, AI-powered applications, and mobile systems using React, Next.js, React Native, Node.js, Fastify, PostgreSQL, MongoDB, and TypeScript in collaborative monorepo environments.",
+      "Build production SaaS platforms, AI-powered applications, and mobile systems using React, Next.js, React Native, Node.js, Express, Fastify, PostgreSQL, MongoDB, and TypeScript.",
       "Engineered scalable backend features including JWT refresh token rotation, OAuth integrations, RBAC systems, presigned URL workflows, background job queues, and secure REST APIs with comprehensive validation and error handling.",
-      "Integrated advanced AI capabilities using OpenAI GPT-4o Vision, Whisper, DALL·E 3, and Anthropic Claude APIs to power computer vision, transcription, intelligent content generation, and data analysis workflows.",
-      "Built and maintained modern frontend dashboards and mobile interfaces with Next.js App Router, TailwindCSS, D3.js, Recharts, and React Native while contributing to Docker-based development workflows and cloud storage integrations using AWS S3 and Cloudflare R2.",
+      "Integrated advanced AI capabilities using OpenAI, Google Gemini, and Anthropic Claude APIs to power computer vision, transcription, intelligent content generation, and data analysis workflows.",
+      "Built and maintained modern frontend dashboards and mobile interfaces with Next.js App Router, TailwindCSS, D3.js, and React Native, with Docker-based workflows and cloud storage integrations using AWS S3 and Cloudflare R2.",
     ],
   },
   {

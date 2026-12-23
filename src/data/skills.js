@@ -3,8 +3,8 @@ const skills = {
   devStack: {
     languages: ["JavaScript", "TypeScript", "Python", "C++", "SQL"],
     frontend: ["React.js", "React Native", "Next.js", "Tailwind CSS", "D3.js", "HTML", "CSS"],
-    backend: ["Node.js", "Express.js", "Fastify", "FastAPI", "gRPC", "REST APIs", "JWT Auth", "Stripe", "OpenAI API", "Gemini API", "BullMQ"],
-    databases: ["PostgreSQL", "PostGIS", "MongoDB", "Mongoose", "MySQL", "Redis", "SQLite"],
+    backend: ["Node.js", "Express.js", "Fastify", "FastAPI", "gRPC", "REST APIs", "JWT Auth", "Laravel", "PHP", "Stripe", "Moyasar", "OpenAI API", "Gemini API", "BullMQ"],
+    databases: ["PostgreSQL", "MongoDB", "Mongoose", "MySQL", "Redis", "SQLite"],
     devTools: ["Git", "GitHub", "Docker", "Kubernetes", "AWS (EC2, k3s)", "Prisma", "Supabase Storage", "AWS S3", "Cloudflare R2", "Coolify", "Traefik", "Postman", "VS Code"],
   },
 
